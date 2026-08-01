@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarvad Publications | Premium Book Publishing</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'gold-light': '#e6c555',
+                        black: '#0F0F0F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-black antialiased">
+
+    <!-- Loader -->
+    <div id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 py-4 px-6 lg:px-12 flex justify-between items-center bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <svg class="w-8 h-8 text-gold group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                </svg>
+                <span class="text-xl md:text-2xl font-bold font-serif tracking-wider text-black group-hover:text-gold transition-colors">SARVAD PUBLICATIONS</span>
+            </a>
+        </div>
+        <div class="hidden lg:flex items-center gap-6 font-medium text-sm">
+            <a href="index.html" class="text-gold transition-colors">Home</a>
+            <a href="about.html" class="hover:text-gold transition-colors">About Us</a>
+            <a href="publish.html" class="hover:text-gold transition-colors">Publish Your Book</a>
+            <a href="store.html" class="hover:text-gold transition-colors">Book Store</a>
+            <a href="services.html" class="hover:text-gold transition-colors">Services</a>
+            <a href="authors.html" class="hover:text-gold transition-colors">Authors</a>
+            <a href="gallery.html" class="hover:text-gold transition-colors">Gallery</a>
+            <a href="contact.html" class="btn-gold px-5 py-2 rounded-full font-semibold uppercase tracking-wide text-xs text-white">Contact Us</a>
+        </div>
+        <button id="mobile-menu-btn" class="lg:hidden text-black focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+        </button>
+    </nav>
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white bg-opacity-95 backdrop-blur-md pt-24 px-6">
+        <div class="flex flex-col gap-6 text-center text-xl font-serif">
+            <a href="index.html" class="text-gold">Home</a>
+            <a href="about.html" class="text-black hover:text-gold">About Us</a>
+            <a href="publish.html" class="text-black hover:text-gold">Publish Your Book</a>
+            <a href="store.html" class="text-black hover:text-gold">Book Store</a>
+            <a href="services.html" class="text-black hover:text-gold">Services</a>
+            <a href="authors.html" class="text-black hover:text-gold">Authors</a>
+            <a href="gallery.html" class="text-black hover:text-gold">Gallery</a>
+            <a href="contact.html" class="text-gold font-bold mt-4">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-[90vh] flex items-center justify-center overflow-hidden">
+        <!-- Background image with dark overlay to remove whiteness and make text pop -->
+        <div class="absolute inset-0 z-0">
+             <div class="absolute inset-0 bg-black/60 z-10"></div>
+             <!-- Using a beautiful library background image -->
+             <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000&auto=format&fit=crop" alt="Library Background" class="w-full h-full object-cover opacity-90">
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center mt-16">
+            <h1 class="text-5xl md:text-7xl font-serif font-bold mb-6 reveal text-white">
+                Where Every Story <br> Becomes <span class="text-gold-gradient">Timeless.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-3xl mx-auto mb-10 font-light reveal delay-100">
+                Premium Book Publishing • ISBN • Editing • Printing • Worldwide Distribution
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center reveal delay-200">
+                <a href="publish.html" class="btn-gold px-8 py-4 rounded-full font-semibold uppercase tracking-wide text-white">Publish Your Book</a>
+                <a href="store.html" class="btn-outline-gold px-8 py-4 rounded-full font-semibold uppercase tracking-wide">Explore Books</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-20 bg-black text-white relative z-20">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="reveal">
+                    <div class="text-4xl md:text-5xl font-serif text-gold font-bold mb-2">
+                        <span class="counter" data-target="5000" data-plus="true">0</span>
+                    </div>
+                    <div class="text-gray-400 uppercase tracking-widest text-xs font-semibold">Books Published</div>
+                </div>
+                <div class="reveal delay-100">
+                    <div class="text-4xl md:text-5xl font-serif text-gold font-bold mb-2">
+                        <span class="counter" data-target="1200" data-plus="true">0</span>
+                    </div>
+                    <div class="text-gray-400 uppercase tracking-widest text-xs font-semibold">Happy Authors</div>
+                </div>
+                <div class="reveal delay-200">
+                    <div class="text-4xl md:text-5xl font-serif text-gold font-bold mb-2">
+                        <span class="counter" data-target="20" data-plus="true">0</span>
+                    </div>
+                    <div class="text-gray-400 uppercase tracking-widest text-xs font-semibold">Countries Served</div>
+                </div>
+                <div class="reveal delay-300">
+                    <div class="text-4xl md:text-5xl font-serif text-gold font-bold mb-2">
+                        <span class="counter" data-target="98" data-percent="true">0</span>
+                    </div>
+                    <div class="text-gray-400 uppercase tracking-widest text-xs font-semibold">Author Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalogue Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="flex justify-between items-end mb-16 reveal">
+                <div>
+                    <h4 class="text-gold uppercase tracking-widest text-sm font-bold mb-4">Masterpieces</h4>
+                    <h2 class="text-4xl font-serif font-bold text-black">Our Catalogue</h2>
+                </div>
+                <a href="store.html" class="hidden md:block btn-gold px-6 py-2 text-white rounded-full font-semibold uppercase tracking-wide text-sm">View More Books</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Book Card 1 -->
+                <div class="group reveal cursor-pointer">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="images/book_cover_1.png" onerror="this.src='https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=600&auto=format&fit=crop'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">The Golden Era</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Alexander Sterling</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$29.99</p>
+                        <a href="store.html" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book Card 2 -->
+                <div class="group reveal cursor-pointer delay-100">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="images/book_cover_2.png" onerror="this.src='https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=600&auto=format&fit=crop'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">Whispers of White</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Eleanor Vance</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$19.99</p>
+                        <a href="store.html" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Book Card 3 -->
+                <div class="group reveal cursor-pointer delay-200">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1629196914375-f7e48f477b6d?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">Shadows & Light</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Marcus Thorne</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$24.99</p>
+                        <a href="store.html" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book Card 4 -->
+                <div class="group reveal cursor-pointer delay-300">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">The Art of Success</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Victoria Chase</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$34.99</p>
+                        <a href="store.html" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 md:hidden">
+                 <a href="store.html" class="btn-gold text-white px-6 py-3 rounded-full font-semibold uppercase tracking-wide text-sm inline-block">View More Books</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 reveal">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gold blur-2xl opacity-10 rounded-full"></div>
+                        <!-- Fixed Image URL -->
+                        <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?q=80&w=800&auto=format&fit=crop" alt="Writing Desk" class="rounded-lg shadow-xl relative z-10 border border-gray-200">
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2 reveal delay-200">
+                    <h4 class="text-gold uppercase tracking-widest text-sm font-bold mb-4">About Sarvad Publications</h4>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6 text-black">Transforming Manuscripts into Masterpieces.</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6 font-light">
+                        At Sarvad Publications, we believe that every story deserves to be told with elegance and precision. As a trusted luxury publishing house, we cater to writers who demand excellence. From rigorous editing to premium printing and global distribution, we handle every detail with uncompromising quality.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-8 font-light">
+                        Join our prestigious roster of authors and let your words shine on a global stage.
+                    </p>
+                    <a href="about.html" class="btn-outline-gold px-6 py-3 rounded-full font-semibold uppercase tracking-wide text-sm inline-block">Discover Our Legacy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publishing Process Timeline -->
+    <section class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <h4 class="text-gold uppercase tracking-widest text-sm font-bold mb-4">Our Process</h4>
+                <h2 class="text-4xl font-serif font-bold text-black">The Journey to Publication</h2>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="flex gap-6 mb-12 timeline-step reveal">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-gold text-white flex items-center justify-center font-bold text-xl shadow-[0_0_15px_rgba(212,175,55,0.4)] z-10">1</div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Submit Manuscript</h3>
+                        <p class="text-gray-600 font-light">Share your final draft with our expert evaluation team.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 mb-12 timeline-step reveal">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full glass-gold text-gold flex items-center justify-center font-bold text-xl z-10 bg-white border border-gold/30">2</div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-2 text-gray-800">Review & Strategy</h3>
+                        <p class="text-gray-600 font-light">We analyze your work and propose a tailored publishing plan.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 mb-12 timeline-step reveal">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full glass-gold text-gold flex items-center justify-center font-bold text-xl z-10 bg-white border border-gold/30">3</div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-2 text-gray-800">Editing & Proofreading</h3>
+                        <p class="text-gray-600 font-light">Polishing your narrative to perfection.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 mb-12 timeline-step reveal">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full glass-gold text-gold flex items-center justify-center font-bold text-xl z-10 bg-white border border-gold/30">4</div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-2 text-gray-800">Cover & Interior Design</h3>
+                        <p class="text-gray-600 font-light">Crafting a visually stunning aesthetic for your book.</p>
+                    </div>
+                </div>
+                <div class="flex gap-6 timeline-step reveal">
+                    <div class="flex-shrink-0 w-12 h-12 rounded-full bg-gold text-white flex items-center justify-center font-bold text-xl shadow-[0_0_15px_rgba(212,175,55,0.4)] z-10">★</div>
+                    <div>
+                        <h3 class="text-2xl font-serif font-bold mb-2">Printing & Worldwide Distribution</h3>
+                        <p class="text-gray-600 font-light">Your masterpiece is printed and distributed across 20+ countries.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 reveal delay-200">
+                <a href="publish.html" class="text-gold hover:text-gold-light transition-colors uppercase tracking-widest text-sm font-semibold border-b border-gold pb-1">View Detailed Process</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 pt-16 pb-8 text-gray-700">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-2 mb-6 group">
+                        <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                        <span class="text-xl md:text-2xl font-bold font-serif tracking-wider text-black">SARVAD PUBLICATIONS</span>
+                    </a>
+                    <p class="text-sm leading-relaxed mb-6 text-gray-500">
+                        Where every story becomes timeless. Premium book publishing, editing, and global distribution.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-serif text-gold text-lg mb-6 font-bold">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="publish.html" class="hover:text-gold transition-colors">Publish Your Book</a></li>
+                        <li><a href="store.html" class="hover:text-gold transition-colors">Book Store</a></li>
+                        <li><a href="blog.html" class="hover:text-gold transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-gold text-lg mb-6 font-bold">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Editing & Proofreading</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Cover Design</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">ISBN Registration</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Global Distribution</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-serif text-gold text-lg mb-6 font-bold">Newsletter</h4>
+                    <p class="text-sm mb-4 text-gray-500">Subscribe for publishing tips.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Email address" class="bg-gray-50 border border-gray-300 px-4 py-2 w-full focus:outline-none focus:border-gold rounded-l-md text-black">
+                        <button type="submit" class="bg-gold text-white px-4 py-2 rounded-r-md font-semibold hover:bg-gold-light transition-colors">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Sarvad Publications. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

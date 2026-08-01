@@ -1,0 +1,45 @@
+<!-- components/navbar.html -->
+<nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4 px-6 lg:px-12 flex justify-between items-center text-white bg-transparent">
+    <div class="flex items-center gap-3">
+        <a href="index.html" class="flex items-center gap-2 group">
+            <!-- Book Logo SVG -->
+            <svg class="w-8 h-8 text-[#D4AF37] group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+            </svg>
+            <span class="text-2xl font-bold font-serif tracking-wider text-white group-hover:text-[#D4AF37] transition-colors">SARVAD</span>
+        </a>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden lg:flex items-center gap-8 font-medium">
+        <a href="index.html" class="hover-gold transition-colors">Home</a>
+        <a href="about.html" class="hover-gold transition-colors">About Us</a>
+        <a href="publish.html" class="hover-gold transition-colors">Publish Your Book</a>
+        <a href="store.html" class="hover-gold transition-colors">Book Store</a>
+        <a href="services.html" class="hover-gold transition-colors">Services</a>
+        <a href="authors.html" class="hover-gold transition-colors">Authors</a>
+        <a href="gallery.html" class="hover-gold transition-colors">Gallery</a>
+        <a href="contact.html" class="btn-gold px-6 py-2 rounded-full font-semibold uppercase tracking-wide text-sm">Contact Us</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button id="mobile-menu-btn" class="lg:hidden text-white focus:outline-none">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+    </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-[#0F0F0F] bg-opacity-95 backdrop-blur-md pt-24 px-6">
+    <div class="flex flex-col gap-6 text-center text-xl font-serif">
+        <a href="index.html" class="text-white hover:text-[#D4AF37]">Home</a>
+        <a href="about.html" class="text-white hover:text-[#D4AF37]">About Us</a>
+        <a href="publish.html" class="text-white hover:text-[#D4AF37]">Publish</a>
+        <a href="store.html" class="text-white hover:text-[#D4AF37]">Book Store</a>
+        <a href="services.html" class="text-white hover:text-[#D4AF37]">Services</a>
+        <a href="authors.html" class="text-white hover:text-[#D4AF37]">Authors</a>
+        <a href="gallery.html" class="text-white hover:text-[#D4AF37]">Gallery</a>
+        <a href="contact.html" class="text-[#D4AF37] font-bold mt-4">Contact Us</a>
+    </div>
+</div>

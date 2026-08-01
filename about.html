@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Sarvad Publications</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { gold: '#D4AF37', 'gold-light': '#e6c555', black: '#0F0F0F' }, fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] } } } }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-black antialiased">
+    <div id="loader"><div class="loader-spinner"></div></div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 py-4 px-6 lg:px-12 flex justify-between items-center bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <svg class="w-8 h-8 text-gold group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                <span class="text-xl md:text-2xl font-bold font-serif tracking-wider text-black group-hover:text-gold transition-colors">SARVAD PUBLICATIONS</span>
+            </a>
+        </div>
+        <div class="hidden lg:flex items-center gap-6 font-medium text-sm">
+            <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+            <a href="about.html" class="text-gold transition-colors">About Us</a>
+            <a href="publish.html" class="hover:text-gold transition-colors">Publish Your Book</a>
+            <a href="store.html" class="hover:text-gold transition-colors">Book Store</a>
+            <a href="services.html" class="hover:text-gold transition-colors">Services</a>
+            <a href="authors.html" class="hover:text-gold transition-colors">Authors</a>
+            <a href="gallery.html" class="hover:text-gold transition-colors">Gallery</a>
+            <a href="contact.html" class="btn-gold px-5 py-2 rounded-full font-semibold uppercase tracking-wide text-xs text-white">Contact Us</a>
+        </div>
+        <button id="mobile-menu-btn" class="lg:hidden text-black focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </nav>
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white bg-opacity-95 backdrop-blur-md pt-24 px-6">
+        <div class="flex flex-col gap-6 text-center text-xl font-serif">
+            <a href="index.html" class="text-black hover:text-gold">Home</a>
+            <a href="about.html" class="text-gold">About Us</a>
+            <a href="publish.html" class="text-black hover:text-gold">Publish Your Book</a>
+            <a href="store.html" class="text-black hover:text-gold">Book Store</a>
+            <a href="services.html" class="text-black hover:text-gold">Services</a>
+            <a href="authors.html" class="text-black hover:text-gold">Authors</a>
+            <a href="gallery.html" class="text-black hover:text-gold">Gallery</a>
+            <a href="contact.html" class="text-gold font-bold mt-4">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-40 pb-20 bg-gray-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 lg:px-12 text-center reveal">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-4">Our <span class="text-gold-gradient">Legacy</span></h1>
+            <p class="text-gray-600 max-w-2xl mx-auto font-light">Dedicated to the art of premium book publishing since 2010.</p>
+        </div>
+    </section>
+
+    <!-- Content -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 reveal delay-100">
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6 text-black">Crafting Masterpieces for the Discerning Reader.</h2>
+                    <p class="text-gray-600 leading-relaxed mb-6 font-light">
+                        Sarvad Publications was founded on a simple premise: a great story deserves a beautiful vessel. We are more than just a publishing house; we are artisans who carefully mold manuscripts into luxurious, timeless books.
+                    </p>
+                </div>
+                <div class="w-full lg:w-1/2 reveal delay-200">
+                    <!-- Fixed Image URL -->
+                    <img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?q=80&w=800&auto=format&fit=crop" class="rounded-lg shadow-xl relative z-10 border border-gray-200">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 pt-16 pb-8 text-gray-700">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="border-t border-gray-200 pt-8 flex justify-center text-sm text-gray-500">
+                <p>&copy; 2026 Sarvad Publications. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

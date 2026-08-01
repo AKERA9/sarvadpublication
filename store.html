@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store | Sarvad Publications</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { gold: '#D4AF37', 'gold-light': '#e6c555', black: '#0F0F0F' }, fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] } } } }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-black antialiased">
+    <div id="loader"><div class="loader-spinner"></div></div>
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed w-full z-50 py-4 px-6 lg:px-12 flex justify-between items-center bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <svg class="w-8 h-8 text-gold group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                <span class="text-xl md:text-2xl font-bold font-serif tracking-wider text-black group-hover:text-gold transition-colors">SARVAD PUBLICATIONS</span>
+            </a>
+        </div>
+        <div class="hidden lg:flex items-center gap-6 font-medium text-sm">
+            <a href="index.html" class="hover:text-gold transition-colors">Home</a>
+            <a href="about.html" class="hover:text-gold transition-colors">About Us</a>
+            <a href="publish.html" class="hover:text-gold transition-colors">Publish Your Book</a>
+            <a href="store.html" class="text-gold transition-colors">Book Store</a>
+            <a href="services.html" class="hover:text-gold transition-colors">Services</a>
+            <a href="authors.html" class="hover:text-gold transition-colors">Authors</a>
+            <a href="gallery.html" class="hover:text-gold transition-colors">Gallery</a>
+            <a href="contact.html" class="btn-gold px-5 py-2 rounded-full font-semibold uppercase tracking-wide text-xs text-white">Contact Us</a>
+        </div>
+        <button id="mobile-menu-btn" class="lg:hidden text-black focus:outline-none">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </nav>
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white bg-opacity-95 backdrop-blur-md pt-24 px-6">
+        <div class="flex flex-col gap-6 text-center text-xl font-serif">
+            <a href="index.html" class="text-black hover:text-gold">Home</a>
+            <a href="about.html" class="text-black hover:text-gold">About Us</a>
+            <a href="publish.html" class="text-black hover:text-gold">Publish Your Book</a>
+            <a href="store.html" class="text-gold">Book Store</a>
+            <a href="services.html" class="text-black hover:text-gold">Services</a>
+            <a href="authors.html" class="text-black hover:text-gold">Authors</a>
+            <a href="gallery.html" class="text-black hover:text-gold">Gallery</a>
+            <a href="contact.html" class="text-gold font-bold mt-4">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-40 pb-20 bg-gray-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 lg:px-12 text-center reveal">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold mb-4">The <span class="text-gold-gradient">Book Store</span></h1>
+            <p class="text-gray-600 max-w-2xl mx-auto font-light">Explore our curated collection of luxury publications across various genres.</p>
+        </div>
+    </section>
+
+    <!-- Filter and Search -->
+    <section class="py-10 bg-white">
+        <div class="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-6 reveal delay-100">
+            <div class="flex gap-4 overflow-x-auto pb-2 w-full md:w-auto text-sm font-semibold tracking-wider uppercase text-gray-500">
+                <button class="text-gold border-b border-gold pb-1 whitespace-nowrap">All</button>
+                <button class="hover:text-gold transition-colors pb-1 whitespace-nowrap">Fiction</button>
+                <button class="hover:text-gold transition-colors pb-1 whitespace-nowrap">Non-Fiction</button>
+            </div>
+            <div class="relative w-full md:w-64">
+                <input type="text" placeholder="Search books..." class="w-full bg-gray-50 border border-gray-300 text-black px-4 py-2 rounded-full focus:outline-none focus:border-gold transition-colors">
+                <svg class="w-5 h-5 absolute right-4 top-2.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Books Grid -->
+    <section class="py-10 pb-24 bg-white">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                
+                <!-- Book Card 1 -->
+                <div class="group reveal cursor-pointer">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="images/book_cover_1.png" onerror="this.src='https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=600&auto=format&fit=crop'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">The Golden Era</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Alexander Sterling</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$29.99</p>
+                        <a href="#" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                 <!-- Book Card 2 -->
+                <div class="group reveal cursor-pointer delay-100">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="images/book_cover_2.png" onerror="this.src='https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=600&auto=format&fit=crop'" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">Whispers of White</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Eleanor Vance</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$19.99</p>
+                        <a href="#" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book Card 3 -->
+                <div class="group reveal cursor-pointer delay-200">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1629196914375-f7e48f477b6d?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">Shadows & Light</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Marcus Thorne</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$24.99</p>
+                        <a href="#" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book Card 4 -->
+                <div class="group reveal cursor-pointer delay-300">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1543002588-bfa74002ed7e?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">The Art of Success</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Victoria Chase</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$34.99</p>
+                        <a href="#" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book Card 5 -->
+                <div class="group reveal cursor-pointer">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1589829085413-56de8ae18c73?q=80&w=600&auto=format&fit=crop" style="filter: hue-rotate(180deg);" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">Echoes of Time</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Julian Moore</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$21.99</p>
+                        <a href="#" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Book Card 6 -->
+                <div class="group reveal cursor-pointer delay-100">
+                    <div class="relative h-[400px] mb-4 overflow-hidden rounded-md shadow-xl">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?q=80&w=600&auto=format&fit=crop" style="filter: sepia(100%);" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-1 group-hover:text-gold transition-colors text-black">Vintage Memories</h3>
+                    <p class="text-gray-500 text-sm font-light mb-1">Clara Oswald</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="text-black font-bold">$39.99</p>
+                        <a href="#" class="flex items-center gap-1 text-gray-500 hover:text-black transition-colors text-sm font-medium">
+                            View <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 pt-16 pb-8 text-gray-700">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="flex items-center gap-2 mb-6 group">
+                        <svg class="w-8 h-8 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                        <span class="text-xl md:text-2xl font-bold font-serif tracking-wider text-black">SARVAD PUBLICATIONS</span>
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Sarvad Publications. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

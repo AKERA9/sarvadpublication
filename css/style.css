@@ -1,0 +1,180 @@
+:root {
+  --color-white: #FFFFFF;
+  --color-gold: #D4AF37;
+  --color-gold-light: #e6c555;
+  --color-black: #0F0F0F;
+  --color-black-light: #1A1A1A;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-white);
+  color: var(--color-black);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-light);
+}
+
+/* Glassmorphism for Light Theme */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.glass-gold {
+  background: rgba(212, 175, 55, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+/* Gold text gradient */
+.text-gold-gradient {
+  background: linear-gradient(90deg, #b08d28 0%, #D4AF37 50%, #b08d28 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+  animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+/* Buttons */
+.btn-gold {
+  background: var(--color-gold);
+  color: var(--color-white);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.btn-gold:hover {
+  background: var(--color-gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+}
+
+.btn-outline-gold {
+  border: 2px solid var(--color-gold);
+  color: var(--color-gold);
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-gold:hover {
+  background: var(--color-gold);
+  color: var(--color-white);
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+/* Loader */
+#loader {
+  position: fixed;
+  inset: 0;
+  background: var(--color-white);
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.5s ease;
+}
+.loader-spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid rgba(212, 175, 55, 0.2);
+  border-radius: 50%;
+  border-top-color: var(--color-gold);
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Hover effects */
+.hover-gold:hover {
+  color: var(--color-gold);
+}
+
+/* Parallax Book Image */
+.hero-image {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Timeline */
+.timeline-step {
+  position: relative;
+}
+.timeline-step::after {
+  content: '';
+  position: absolute;
+  top: 50px;
+  bottom: -30px;
+  left: 20px;
+  width: 2px;
+  background: rgba(212, 175, 55, 0.3);
+}
+.timeline-step:last-child::after {
+  display: none;
+}
+
+/* Book Flip Effect */
+.book-card {
+  perspective: 1000px;
+  transition: transform 0.5s ease;
+}
+.book-card:hover {
+  transform: translateY(-10px);
+}
+.book-cover-inner {
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+.book-card:hover .book-cover-inner {
+  transform: rotateY(180deg);
+}
+.book-front, .book-back {
+  backface-visibility: hidden;
+}
+.book-back {
+  transform: rotateY(180deg);
+}
+
+/* Fade in scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
